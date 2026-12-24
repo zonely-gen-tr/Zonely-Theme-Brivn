@@ -2,11 +2,15 @@
 
 Pair a compact news feed with a grid of player portraits in a rose-accented Zonely theme.
 
-[Download Brivn 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Brivn/releases/download/v5.1.0/Zonely-Brivn-5.1.0-399bd80fbb5d633a.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Brivn/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Brivn 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Brivn/releases/download/v5.1.1/Zonely-Brivn-5.1.1-f86d28328f3715d3.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Brivn/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Brivn in light mode](preview/light.webp) | ![Brivn in dark mode](preview/dark.webp) |
+| ![Brivn in light mode](showcase/Brivn-light.webp) | ![Brivn in dark mode](showcase/Brivn-dark.webp) |
+
+[Open the full light preview](showcase/Brivn-light.webp) · [Open the full dark preview](showcase/Brivn-dark.webp)
 
 ## Use Brivn
 

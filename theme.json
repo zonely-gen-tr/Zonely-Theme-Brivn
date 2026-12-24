@@ -1,7 +1,7 @@
 {
   "id": "Brivn",
   "name": "Brivn",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Pair a compact news feed with a grid of player portraits in a rose-accented Zonely theme.",
   "public": true,
@@ -9,8 +9,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Assets/img/themesimgs/brivnlight.png",
-  "previewDark": "/Files/Assets/img/themesimgs/brivndark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "Default",
   "base": false,
