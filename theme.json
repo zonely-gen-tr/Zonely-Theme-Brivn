@@ -1,0 +1,26 @@
+{
+  "id": "Brivn",
+  "name": "Brivn",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Pair a compact news feed with a grid of player portraits in a rose-accented Zonely theme.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Assets/img/themesimgs/brivnlight.png",
+  "previewDark": "/Files/Assets/img/themesimgs/brivndark.png",
+  "category": "game",
+  "extends": "Default",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "previewAccent": "#50549f",
+  "localizedDescriptions": {
+    "tr_TR": "İlk izlenimi sessizce zirveye taşır.",
+    "en_US": "Pair a compact news feed with a grid of player portraits in a rose-accented Zonely theme."
+  }
+}
